@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stevegreen2.github.io/stevegreen2-website/sitemap.xml
